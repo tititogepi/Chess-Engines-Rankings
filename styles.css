@@ -1,0 +1,39 @@
+h2 {
+    text-align: center
+}
+
+h1 {
+    text-align: center
+}
+
+a {
+    color: #514949
+}
+
+body {
+      background-color: #5d95a1
+}
+
+h1 {
+    color: black
+}
+
+h2 {
+    color: #cf2929 
+}
+
+table {
+       border: solid 1px black;
+}
+
+th {
+	border : solid 1px black;
+}
+
+table {
+       margin: auto
+}
+
+th {
+    text-align: center
+}
